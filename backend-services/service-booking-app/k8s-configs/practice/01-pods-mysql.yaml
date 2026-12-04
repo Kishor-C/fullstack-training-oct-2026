@@ -1,0 +1,17 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: mysql-pods
+  labels:
+    app.kubernetes.io/name: mysql-pods
+spec:
+  containers:
+  - name: mysql-pods
+    image: mysql:8.0
+    ports:
+      - containerPort: 3306
+    env: 
+      - name: MYSQL_ROOT_PASSWORD
+        value: "root123"
+      - name: MYSQL_DATABASE
+        value: "mydb"
