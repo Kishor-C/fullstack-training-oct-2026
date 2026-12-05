@@ -4,7 +4,6 @@ metadata:
   name: springboot-service
   labels:
     app: springboot
-    tier: backend
 spec:
   type: NodePort
   selector:

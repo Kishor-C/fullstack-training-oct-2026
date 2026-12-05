@@ -4,7 +4,6 @@ metadata:
   name: mysql-deployment
   labels:
     app: mysql
-    tier: database
 spec:
   replicas: 1
   selector:
