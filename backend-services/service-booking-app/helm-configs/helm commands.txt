@@ -1,0 +1,12 @@
+helm lint ./my-app/
+helm install my-release ./my-app
+helm list
+kubectl get all
+
+
+# suppose you have changed one of the yaml then what to redeploy use 
+helm upgrade my-release ./my-app
+
+# to uninstall and reinstall
+helm uninstall my-release
+helm install my-release ./my-app
